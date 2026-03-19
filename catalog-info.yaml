@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: backend-tests-dotnet-basic-vnnvpzmb-gitops
+  description: This is GitOps manifest for backend-tests-dotnet-basic-vnnvpzmb   
+  links:
+    - url: https://www.redhat.com/en/solutions/trusted-software-supply-chain
+      title: Trusted Secure Supply Chain 
+      icon: dashboard
+      type: admin-dashboard
+  annotations:    
+    argocd/app-selector: tssc/gitops=backend-tests-dotnet-basic-vnnvpzmb
+    backstage.io/kubernetes-id: backend-tests-dotnet-basic-vnnvpzmb 
+    backstage.io/techdocs-ref: dir:. 
+    jenkins.io/job-full-name: backend-tests-dotnet-basic-vnnvpzmb-gitops
+spec:
+  type: gitops
+  owner: user:guest 
+  lifecycle: experimental
+  dependsOn:
+    - component:backend-tests-dotnet-basic-vnnvpzmb
