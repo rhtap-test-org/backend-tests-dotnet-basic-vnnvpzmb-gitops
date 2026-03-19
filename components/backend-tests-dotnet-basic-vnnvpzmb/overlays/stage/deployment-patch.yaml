@@ -12,5 +12,5 @@ spec:
   template: 
     spec:
       containers:
-      - image: quay.io/redhat-tssc/task-runner:1.9
+      - image: quay.io/tsscui/backend-tests-dotnet-basic-vnnvpzmb:jenkins-63bcd3e9994a067e245294f62f5e4826f4c990b8
         name: container-image  
